@@ -1,10 +1,5 @@
 # Lesson 02 — CPU Introduction
 
-**Course:** Computer Architecture  
-**Module:** Computer Components  
-**Lesson:** CPU Introduction  
-**Sumber utama:** Dokumentasi dan transcript video KodeKloud  
-**Fokus:** Komponen CPU, cara CPU memproses instruksi, cores, threads, multitasking, multithreading, dan clock speed.
 
 ---
 
