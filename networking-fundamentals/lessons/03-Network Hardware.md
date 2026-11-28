@@ -56,7 +56,7 @@ NIC adalah salah satu komponen dasar jaringan: tanpa interface jaringan yang ses
 
 ## 5. Perangkat Router Rumah Multifungsi
 
-![Fungsi perangkat router rumah]
+
 
 Perangkat yang biasa disebut “router rumah” sering kali menggabungkan beberapa fungsi dalam satu kotak:
 
@@ -75,7 +75,7 @@ Fungsi tambahan yang disebut dalam pembahasan:
 
 **Topology** adalah susunan atau bentuk hubungan antarperangkat dalam jaringan.
 
-![Perbandingan jenis topology]
+
 
 ### 6.1 Bus Topology
 
