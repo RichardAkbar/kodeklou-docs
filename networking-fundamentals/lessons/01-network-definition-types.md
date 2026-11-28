@@ -34,7 +34,7 @@ Pemilihan media koneksi bergantung pada kebutuhan. Lingkungan yang membutuhkan k
 
 ## 4. Jenis Jaringan Berdasarkan Cakupan
 
-![Diagram jenis jaringan berdasarkan cakupan](../images/jenis-jaringan.png)
+
 
 ### 4.1 Personal Area Network (PAN)
 
@@ -84,7 +84,7 @@ Ketika jarak jaringan bertambah, latency umumnya meningkat karena data melewati 
 
 Layanan tersebut menggunakan infrastruktur Internet yang sama, tetapi memiliki kebutuhan aplikasi yang berbeda.
 
-![Ilustrasi hubungan skala jaringan](../images/jenis-jaringan.png)
+
 
 ## 6. Keamanan dan Pengelolaan Jaringan
 
@@ -103,7 +103,7 @@ Jaringan WAN yang terbuka atau dikelola dengan buruk dapat membuat banyak sistem
 
 Cara perangkat berbagi data memengaruhi performa, kemudahan pengelolaan, dan keamanan.
 
-![Perbandingan model komunikasi jaringan](../images/model-komunikasi.png)
+
 
 ### 7.1 Peer-to-Peer (P2P)
 
